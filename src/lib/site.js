@@ -14,7 +14,7 @@ export const people = {
 		tel: '+4790946768',
 		email: 'sm@optiram.no',
 		img: '/img/sveinung.webp',
-		imgPos: 'center 20%'
+		imgPos: 'center 25%'
 	},
 	stian: {
 		name: 'Stian S. Alvsvåg',
@@ -83,6 +83,6 @@ export const newsImages = {
 	stian: { kind: 'photo', src: '/img/stian.webp', pos: 'center 25%' },
 	lokaler: { kind: 'logo', src: 'optiram', tone: 'accent' },
 	i4factory: { kind: 'logo', src: '/img/i4factory.png', tone: 'dark' },
-	sveinung: { kind: 'photo', src: '/img/sveinung.webp', pos: 'center 20%' },
+	sveinung: { kind: 'photo', src: '/img/sveinung.webp', pos: 'center 25%' },
 	eiere: { kind: 'logo', src: 'optiram', tone: 'accent' }
 };
